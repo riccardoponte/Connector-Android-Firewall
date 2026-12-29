@@ -42,9 +42,10 @@ adb install -r "Connector.apk"
 1. Apri **Connector** sul telefono.
 2. Nella lista delle applicazioni, tocca il pulsante **Wi-Fi** o **Dati** accanto alle app a cui vuoi togliere Internet (il pulsante diventerà rosso con la scritta **OFF**).
    - *Suggerimento*: toccando direttamente la riga dell'app blocchi o sblocchi contemporaneamente sia Wi-Fi sia Dati.
-3. Attiva l'interruttore generale in alto nella card **"Blocco Connessione"**.
+3. Attiva l'interruttore generale in alto, accanto allo stato del blocco.
 4. Alla prima attivazione Android mostrerà la richiesta di autorizzazione per la VPN locale: premi **Consenti / OK**.
 5. Per restituire Internet a tutte le app o mettere in pausa il blocco, spegni l'interruttore in alto oppure tocca **"Disattiva"** direttamente dalla notifica di Android.
+6. Dal menu **⋮** puoi aggiornare l’elenco delle app o sbloccarle tutte quando sono presenti blocchi.
 
 ---
 
@@ -97,9 +98,10 @@ adb install -r "Connector.apk"
 1. Open **Connector** on your phone.
 2. In the application list, tap the **Wi-Fi** or **Data** button next to the apps from which you want to remove Internet access (the button turns red displaying **OFF**).
    - *Tip*: tapping the app row directly blocks or unblocks both Wi-Fi and Data simultaneously.
-3. Turn on the master switch at the top in the **"Connection Block"** card.
+3. Turn on the master switch at the top, beside the block status.
 4. On first activation, Android will display the permission request for the local VPN: tap **Allow / OK**.
 5. To restore Internet access to all apps or pause the block, turn off the switch at the top or tap **"Deactivate"** directly from the Android notification.
+6. Use the **⋮** menu to refresh the app list or unblock all apps when blocks are present.
 
 ---
 
